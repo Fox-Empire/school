@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<head>
+    <title>Sign Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <button onclick="window.location.href = '/'">Return</button>
+    </header>
+
+    <div id="pre">
+        <h1>Saskatchwan Sign Test</h1>
+        <p>
+            You'll be asked 20 random questions about the signs that can be found in Saskatchewan, you'll need to get 15 correct to pass!
+        </p>
+        <button onclick="startTest();" style="scale: 6; margin-top: 50px;">
+            Begin Sign Test
+        </button>
+    </div>
+
+    <div id="question" style="display: none;">
+        <p id="imagedisclaimer">IF THE IMAGE DOESN'T CHANGE THEN JUST WAIT!!!!!</p>
+        <div id="context">Context: Watch out for upcoming intersection</div>
+
+        <div class="image-container">
+            <img src="https://placehold.co/512" id="image" alt="Road Sign">
+        </div>
+
+        <div style="display: flex; width: 100%; justify-content: center; align-items: center; gap: 20px;">
+            <form id="options-form">
+                <label class="option">
+                    <input type="radio" name="sign-option" value="0"> <span class="option-text">Option 1</span>
+                </label>
+                <label class="option">
+                    <input type="radio" name="sign-option" value="1"> <span class="option-text">Option 2</span>
+                </label>
+                <label class="option">
+                    <input type="radio" name="sign-option" value="2"> <span class="option-text">Option 3</span>
+                </label>
+                <label class="option">
+                    <input type="radio" name="sign-option" value="3"> <span class="option-text">Option 4</span>
+                </label>
+            </form>
+            <p id="meaning" style="display: none;"></p>
+        </div>
+
+        <button id="next">Next</button>
+    </div>
+
+    <div id="results" style="display: none;">
+        <h1 id="result-text-1"></h1>
+
+        <button onclick="startTest();" style="scale: 6; margin-top: 50px;">
+            Try again?
+        </button>
+        <div id="wrong-answers"></div>
+        <img id="youre_stupid" style="display: none; scale: 0.8;" src="https://c.tenor.com/_KLCyGnDR_MAAAAd/tenor.gif">
+    </div>
+
+    <footer>
+        <sub>This test was made in 2026, the SGI handbook may have updated since the creation of this test!</sub>
+    </footer>
+    <script src="script.js"></script>
+</body>

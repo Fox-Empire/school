@@ -1,0 +1,1711 @@
+[
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-2-stop.jpg.svg/93f82821-c14f-4402-951b-545c8abde6a4",
+        "context": "What does this sign shape mean?",
+        "correct": "Stop",
+        "meaning": "The stop sign, a red octagon with white lettering, means come to a full stop and be sure the way is clear before proceeding.\n\nNote: The old school zone sign has a pentagon shape, but with a blue background and shows a white silhouette of children. These signs are currently being replaced.\nRev: 2025",
+        "possible_incorrect": [
+            "Regulatory",
+            "Yield",
+            "Warning",
+            "Railway crossing",
+            "School zone"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-2-regulatory.jpg.svg/0a78f545-52a0-4e0d-b1df-487b2dc6cce4",
+        "context": "What does this sign shape mean?",
+        "correct": "Regulatory",
+        "meaning": "Regulatory signs are white rectangles or squares with black or other coloured lettering. These signs state the law, such as speed limits, parking regulations and turning and passing movements.",
+        "possible_incorrect": [
+            "Yield",
+            "Warning",
+            "Railway crossing",
+            "School zone",
+            "Stop"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-2-yield.jpg.svg/111850de-cdf0-4ec4-8dae-68c9f13b957f",
+        "context": "What does this sign shape mean?",
+        "correct": "Yield",
+        "meaning": "Yield right of way signs are triangular and have a red border on a white background. A yield sign means you must reduce speed when approaching an intersection. Give right of way and stop if necessary if any other traffic is in, or closely approaching, the intersection.",
+        "possible_incorrect": [
+            "Regulatory",
+            "Warning",
+            "Railway crossing",
+            "School zone",
+            "Stop"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-2-Warning.jpg.svg/dc15ec9d-c29f-4729-bf73-66f2803ac902",
+        "context": "What does this sign shape mean?",
+        "correct": "Warning",
+        "meaning": "Warning signs are diamond shaped and are yellow or orange with black letters or symbols. They warn of dangerous or unusual conditions ahead, such as a curve, turn, dip or side road.",
+        "possible_incorrect": [
+            "Regulatory",
+            "Yield",
+            "Railway crossing",
+            "School zone",
+            "Stop"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-2-crossing.jpg.svg/fb014759-d6e4-466f-88b5-c1c9ace3ecc0",
+        "context": "What does this sign shape mean?",
+        "correct": "Railway crossing",
+        "meaning": "The crossbuck is the traditional symbol at roadway-railway crossings. The colour of the crossbuck is the same as a yield sign and has the same meaning; give right of way and stop if necessary.",
+        "possible_incorrect": [
+            "Regulatory",
+            "Yield",
+            "Warning",
+            "School zone",
+            "Stop"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-2-schoolzone.jpg.svg/1bcb97e5-de82-43dc-b2a3-70cc2b1cb2af",
+        "context": "What does this sign shape mean?",
+        "correct": "School zone",
+        "meaning": "The school zone signs have a pentagon shape, with a fluorescent yellow-green background and show a black silhouette of children.\n\nWhen this sign has a \"Maximum Speed\" or \"km/h during School Days\" tab mounted underneath, it means the speed is to be observed as indicated.",
+        "possible_incorrect": [
+            "Regulatory",
+            "Yield",
+            "Warning",
+            "Railway crossing",
+            "Stop"
+        ]
+    },
+
+    
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-3-red.jpg/bae483ca-ece2-4da6-9c6b-e5f5d2b77792?t=1483119290000",
+        "context": "What does a sign of this color mean?\nRed",
+        "correct": "Stop or prohibition",
+        "meaning": "",
+        "possible_incorrect": [
+            "General information or service road information",
+            "Indicates traffic movement such as turns which are permitted or directional guidance",
+            "General warning danger/caution",
+            "School zone and school crosswalk ahead signs",
+            "Regulatory",
+            "Construction and maintenance warning"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-3-blue.jpg/2428d3c8-8723-4866-863a-72c432147c7b?t=1483119289000",
+        "context": "What does a sign of this color mean?\nBlue",
+        "correct": "General information or service road information",
+        "meaning": "",
+        "possible_incorrect": [
+            "Stop or prohibition",
+            "Indicates traffic movement such as turns which are permitted or directional guidance",
+            "General warning danger/caution",
+            "School zone and school crosswalk ahead signs",
+            "Regulatory",
+            "Construction and maintenance warning"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-3-green.jpg/7c27ba07-a88b-4846-a198-f7e7d0d898b5?t=1483119290000",
+        "context": "What does a sign of this color mean?\nGreen",
+        "correct": "Indicates traffic movement such as turns which are permitted or directional guidance",
+        "meaning": "",
+        "possible_incorrect": [
+            "Stop or prohibition",
+            "General information or service road information",
+            "General warning danger/caution",
+            "School zone and school crosswalk ahead signs",
+            "Regulatory",
+            "Construction and maintenance warning"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-3-yellow.jpg/0e27d443-802f-46af-8e80-32a6bdf1842b?t=1483119291000",
+        "context": "What does a sign of this color mean?\nYellow",
+        "correct": "General warning danger/caution",
+        "meaning": "",
+        "possible_incorrect": [
+            "Stop or prohibition",
+            "General information or service road information",
+            "Indicates traffic movement such as turns which are permitted or directional guidance",
+            "School zone and school crosswalk ahead signs",
+            "Regulatory",
+            "Construction and maintenance warning"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-3-fluorescent.jpg/82aae08b-952c-4cdc-aaf2-e46d9ee0a4dd?t=1483119289000",
+        "context": "What does a sign of this color mean?\nFluorescent yellow-green",
+        "correct": "School zone and school crosswalk ahead signs",
+        "meaning": "",
+        "possible_incorrect": [
+            "Stop or prohibition",
+            "General information or service road information",
+            "Indicates traffic movement such as turns which are permitted or directional guidance",
+            "General warning danger/caution",
+            "Regulatory",
+            "Construction and maintenance warning"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-3-white.jpg/fce0faf3-8910-44eb-adc9-534dc362d72f?t=1483119290000",
+        "context": "What does a sign of this color mean?\nWhite",
+        "correct": "Regulatory",
+        "meaning": "",
+        "possible_incorrect": [
+            "Stop or prohibition",
+            "General information or service road information",
+            "Indicates traffic movement such as turns which are permitted or directional guidance",
+            "General warning danger/caution",
+            "School zone and school crosswalk ahead signs",
+            "Construction and maintenance warning"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-3-orange.jpg/b6334cd4-2a31-4bdb-90dc-4fca057b0f39?t=1483119290000",
+        "context": "What does a sign of this color mean?\nOrange",
+        "correct": "Construction and maintenance warning",
+        "meaning": "",
+        "possible_incorrect": [
+            "Stop or prohibition",
+            "General information or service road information",
+            "Indicates traffic movement such as turns which are permitted or directional guidance",
+            "General warning danger/caution",
+            "School zone and school crosswalk ahead signs",
+            "Regulatory"
+        ]
+    },
+
+
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-4-oneway.jpg.svg/cf43be56-f4d2-464c-a98d-64b65da716ce",
+        "context": "",
+        "correct": "One-way street or highway",
+        "meaning": "",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "Chevron",
+            "Arrowhead",
+            "A useless arrow"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-4-twoway.jpg.svg/661c0970-35b7-4056-9448-443f9b6fabab",
+        "context": "",
+        "correct": "Two-way traffic",
+        "meaning": "",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "Two-way traffic ahead",
+            "One-way traffic",
+            "One-way traffic ahead"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-4-max100.jpg.svg/9893b64b-bba0-497c-891b-f820ce7d9673",
+        "context": "",
+        "correct": "The maximum speed allowed under ideal conditions",
+        "meaning": "",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "The minimum speed allowed under ideal conditions",
+            "The maximum speed allowed when snowing",
+            "The maximum speed allowed during a storm",
+            "Advance warning of a lower maximum speed zone ahead",
+            "The maximum speed allowed in a work zone"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-4-max50.jpg.svg/0abf0e5a-458e-44c9-9183-f5690162b973",
+        "context": "",
+        "correct": "Advance warning of a lower maximum speed zone ahead",
+        "meaning": "",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "The maximum speed allowed under ideal conditions",
+            "The minimum speed allowed under ideal conditions",
+            "The maximum speed allowed in a work zone"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-4-slowto60.jpg.svg/b1b24987-71fe-46b9-85f6-b66f77e79015",
+        "context": "",
+        "correct": "The maximum speed allowed in a work zone*",
+        "meaning": "The fine for speeding triples when travelling greater than the posted speed limit past workers. Workers are identified as anyone within 3 km of a traffic control person, survey crew or highway workers sign identified on the Warning signs page (https://sgi.sk.ca/handbook/-/knowledge_base/drivers/warning-signs)",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "The maximum speed allowed under ideal conditions",
+            "The minimum speed allowed under ideal conditions",
+            "Advance warning of a lower maximum speed zone ahead"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-4-keeptoright.jpg.svg/d746556e-15a5-46ad-b3b8-77b7a989f937",
+        "context": "",
+        "correct": "Keep to the right of traffic islands or obstruction",
+        "meaning": "",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "Keep to the left of traffic islands or obstruction",
+            "Keep going straight",
+            "Divided highway ahead",
+            "Divided highway begins",
+            "Divided highway ends"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-4-donotenter.jpg.svg/600f33e6-7030-4a34-a361-7850c90a05a7",
+        "context": "",
+        "correct": "Do not enter",
+        "meaning": "",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "Yield",
+            "Stop",
+            "Flat road ahead"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-4-passing.jpg.svg/143e7f01-8462-42c0-ad56-04ead0b5e45c",
+        "context": "",
+        "correct": "Passing permitted",
+        "meaning": "",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "Passing not permitted",
+            "Two lane road",
+            "Not a two lane road"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-4-nopassing.jpg.svg/64807a95-90ad-4a25-92b2-0db0f538febd",
+        "context": "",
+        "correct": "Passing not permitted",
+        "meaning": "",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "Passing permitted",
+            "Not a two lane road",
+            "A two lane road"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-4-turn.jpg.svg/4ac83937-fdbb-4620-94e6-7d36e3d6ca4b",
+        "context": "",
+        "correct": "U-turn permitted",
+        "meaning": "",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "No U-turn",
+            "Sharp turns allowed",
+            "Sharp left turns allowed"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-4-nouturn.jpg.svg/fc8990bb-3f19-4baa-b3dc-3db0f32d8d0b",
+        "context": "",
+        "correct": "No U-turn",
+        "meaning": "You must not turn your vehicle around in the roadway to travel in the opposite direction (no U-turn)",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "U-turn permitted",
+            "No sharp turns",
+            "No sharp left turns"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-4-heavytrucks.jpg.svg/976a4bba-27b8-499b-bfc5-87e4f3429ccc",
+        "context": "",
+        "correct": "Heavy trucks should use this roadway",
+        "meaning": "",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "No heavy trucks are allowed on roadway",
+            "Vehicle MUST be heavy to use this roadway",
+            "Vehicle must NOT be heavy to use this roadway"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-4-no-heavy.jpg.svg/54d5b3e2-d6de-471a-8dad-4885b66f57e7",
+        "context": "",
+        "correct": "No heavy trucks are allowed on roadway",
+        "meaning": "",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "Heavy trucks should use this roadway",
+            "No trucks allowed",
+            "Vehicle MUST be heavy to use this roadway"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-4-dangerousgoods.jpg.svg/707989b1-0817-450c-8eee-fc6c6970dbdf",
+        "context": "",
+        "correct": "Dangerous goods route",
+        "meaning": "",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "Dangerous goods carriers prohibited",
+            "Route for trucks carrying squares rotated 45°",
+            "Follow warning signs",
+            "Follow construction signs"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-4-nodangerousgoods.jpg.svg/a25c767a-391c-4afb-b543-9c40309c82dd",
+        "context": "",
+        "correct": "Dangerous goods carriers prohibited",
+        "meaning": "",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "Dangerous goods route",
+            "Route for trucks that arent carrying squares rotated 45°",
+            "Dont follow warning signs",
+            "Dont follow construction signs"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-4-truckins.jpg.svg/2fb42949-63ac-43a1-96f5-5af651c3742e",
+        "context": "",
+        "correct": "Truck inspection station",
+        "meaning": "",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "Truck timeout",
+            "Truck's only allowed between 06:00 and 18:00",
+            "Trucks must be off of the road in the designated amount of time or else there will be a fine"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-3-truckinspection2.jpg.svg/ac0d8abd-260f-4713-af9e-a4ebdff0d75a",
+        "context": "",
+        "correct": "Truck inspection station",
+        "meaning": "This one one is identical to the other Truck inspection station except for the fact that this one indicates which direction to go",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "Truck timeout",
+            "Truck's only allowed between 06:00 and 18:00",
+            "Trucks must be off of the road in the designated amount of time or else there will be a fine"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-4-overdimensional.jpg.svg/b3425d39-ed2f-4e07-974f-c39fb9d6758e",
+        "context": "",
+        "correct": "Over dimensional route",
+        "meaning": "",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "Dangerous Driver",
+            "Dragonfruit transportation allowed",
+            "Dump trucks have the right of way"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-4-weightlimit.jpg.svg/5e78001b-dddd-40c2-84cf-7ec3c7fda04e",
+        "context": "",
+        "correct": "Weight limit of vehicle permitted",
+        "meaning": "Weight limit of vehicle permitted on highway or bridge expressed in tonnes",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "Maximum number of tree's allowed to be transported on this route",
+            "Maximum number of vehicles allowed on a road",
+            "Weight limit of vehicle permitted provided in kg"
+        ]
+    },
+    
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-5-parking-as-indicated.jpg.svg/f3809fde-5c1e-49ae-bfb7-5e87c747fb4a",
+        "context": "",
+        "correct": "Parking allowed as indicated",
+        "meaning": "",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "No parking allowed as indicated",
+            "Pass go and collect 200",
+            "Stopping prohibited as indicated"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-5-no-stopping.jpg.svg/3dd8f121-8386-4b95-9b57-817f2987fd69",
+        "context": "",
+        "correct": "Do not stop to wait",
+        "meaning": "",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "Stopping permitted at any time",
+            "Free parking",
+            "Disobey stop signs",
+            "Yield"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-5-parkingprohibited.jpg.svg/346a0b7a-b8e5-4464-89d2-94c6f514ba9e",
+        "context": "",
+        "correct": "Parking prohibited as indicated",
+        "meaning": "",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "No free parking",
+            "Free parking",
+            "Parking is allowed as indicated",
+            "Stopping prohibited as indicated"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-5-stoppingprohibited.jpg.svg/b9dd51bc-b526-434b-90a4-f41a9301bd6b",
+        "context": "",
+        "correct": "Stopping prohibited as indicated",
+        "meaning": "",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "Stopping is allowed as indicated",
+            "There are no stop signs within a 3 block radius",
+            "Parking prohibited as indicated"
+        ]
+    },
+
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-6-crosswalk.jpg.svg/bc506546-10b0-46ae-a5b2-e1f89f248b12",
+        "context": "",
+        "correct": "Pedestrian crosswalk",
+        "meaning": "This is a crosswalk",
+        "type": "Regulatory",
+        "rev": "new",
+        "possible_incorrect": [
+            "You must get out of your vehicle and walk",
+            "School zone ahead",
+            "Police crosswalk"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-6-schoolcrosswalk.jpg.svg/bef733e7-5e12-45bb-a9d5-f56af72b8975",
+        "context": "",
+        "correct": "School Crosswalk",
+        "meaning": "This is a school crosswalk",
+        "type": "Regulatory",
+        "rev": "new",
+        "possible_incorrect": [
+            "School zone ahead",
+            "Kids playing",
+            "Police crosswalk"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-6-old-corsswalk.jpg.svg/5f55c5bd-04d4-4a2e-b1fe-7a58e34f3234",
+        "context": "",
+        "correct": "Pedestrian crosswalk",
+        "meaning": "This is a crosswalk",
+        "type": "Regulatory",
+        "rev": "old",
+        "possible_incorrect": [
+            "You must get out of your vehicle and walk",
+            "School zone ahead",
+            "Police crosswalk"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-6-old-school.jpg.svg/6f41183a-d9d2-44d1-9add-10daa95b3fff",
+        "context": "",
+        "correct": "School Crosswalk",
+        "meaning": "This is a school crosswalk",
+        "type": "Regulatory",
+        "rev": "old",
+        "possible_incorrect": [
+            "School zone ahead",
+            "Kids playing",
+            "Police crosswalk"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-6-large-crosswalk.jpg.svg/9fbc0b5e-35c0-4c64-9db9-67234d94722f",
+        "context": "",
+        "correct": "Pedestrian crosswalk",
+        "meaning": "Traffic must stop when lights are flashing and proceed when safe",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "School Crosswalk",
+            "Kids playing",
+            "School zone ahead",
+            "The old pedestrian crosswalk sign",
+            "The old school crosswalk sign"
+        ]
+    },
+    
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-7-buslane.jpg.svg/89713be5-f81f-4289-afef-e4cbaac72fde",
+        "context": "",
+        "correct": "Bus lane",
+        "meaning": "",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "Bus always parked here during the designated times",
+            "Bicycle lane",
+            "Motercycle lane"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-7-bikelane.jpg.svg/3386802e-decb-476a-ae7a-497760e4b541",
+        "context": "",
+        "correct": "Bicycle lane",
+        "meaning": "",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "Vehicle lane",
+            "Bus lane",
+            "Motercycle lane"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-7-turn-left.jpg.svg/6cc46984-9cdd-4048-8002-f68e4d3b911f",
+        "context": "",
+        "correct": "This lane must turn left",
+        "meaning": "",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "This lane must turn right",
+            "This lane must not turn left",
+            "This lane can go either straight or left",
+            "This lane can go either straight or right",
+            "This lane must go straight",
+            "This lane can go any way"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-7-left-or-through.jpg.svg/dc73071c-67b2-469d-a3db-b383d0fc1153",
+        "context": "",
+        "correct": "This lane left or through",
+        "meaning": "",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "This lane right or through",
+            "This lane must go left",
+            "This lane must go right",
+            "This lane must go straight",
+            "This lane can go any way"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-7-must-turn-right.jpg.svg/dd7e80ab-721e-4af9-ae13-8337f677ba54",
+        "context": "",
+        "correct": "This lane must turn right",
+        "meaning": "",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "This lane must turn left",
+            "This lane must not turn right",
+            "This lane can go either straight or right",
+            "This lane can go either straight or left",
+            "This lane must go straight",
+            "This lane can go any way"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-7-right-or-through.jpg.svg/282e8955-1223-489c-b0e1-256ea321a740",
+        "context": "",
+        "correct": "This lane right or through",
+        "meaning": "",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "This lane left or through",
+            "This lane must go left",
+            "This lane must go right",
+            "This lane must go straight",
+            "This lane can go any way"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-7-two-turning-lanes.jpg.svg/f622766f-ac17-4fee-8f10-89bd98b2e12a",
+        "context": "",
+        "correct": "Two turning lanes left/right",
+        "meaning": "No, you are not the only person who noticed the 2 signs aren't lined up, and yes, it is annoying me 😭",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "This lane must turn left/right",
+            "This lane must go straight",
+            "One turning lane left/right",
+            "These lanes turn onto a one lane road"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-7-through-only.jpg.svg/fa809faa-e57c-4d21-a0f1-9df63aee75ff",
+        "context": "",
+        "correct": "This lane through only",
+        "meaning": "",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "Look up for the actual sign",
+            "Left turn only",
+            "Right turn only",
+            "This lane can go any way"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-7-all-mevements.jpg.svg/5211ee71-7e9d-4f79-bf54-5d4d807883b1",
+        "context": "",
+        "correct": "This lane all movements",
+        "meaning": "",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "This lane can only go left/right",
+            "This lane must only go straight",
+            "This lane cannot go straight",
+            "This lane cannot go left",
+            "This lane cannot go right"
+        ]
+    },
+    
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-8-no-left-turn.jpg.svg/3ff5b0f6-d833-4436-8fa2-a0ccb5db933b",
+        "context": "",
+        "correct": "No left turn",
+        "meaning": "",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "No right turn",
+            "Left turn permitted",
+            "Right turn permitted"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-8-no-right-turn.jpg.svg/2bd3a9a4-503d-4056-9351-2d26d014a1ae",
+        "context": "",
+        "correct": "No right turn",
+        "meaning": "",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "No left turn",
+            "Left turn permitted",
+            "Right turn permitted"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-8-left-turn.jpg.svg/025164b2-7024-4fab-8d4d-8735864e6aac",
+        "context": "",
+        "correct": "Go straight or left turn only",
+        "meaning": "",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "Go straight or right turn only",
+            "Go straight only",
+            "Go left only",
+            "Go right only",
+            "Any direction allowed"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-8-right-turn.jpg.svg/674754dc-9514-41f3-b154-4a5de002a23c",
+        "context": "",
+        "correct": "Go straight or right turn only",
+        "meaning": "",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "Go straight or left turn only",
+            "Go straight only",
+            "Go left only",
+            "Go right only",
+            "Any direction allowed"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-8-turn-right-or-lefty.jpg.svg/c1698945-2435-455b-b32c-970edf8408ae",
+        "context": "",
+        "correct": "Turn right or left",
+        "meaning": "",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "Go straight only",
+            "Any direction allowed",
+            "This lane can only go left",
+            "This lane can only go right",
+            "This lane can go either straight or left",
+            "This lane can go either straight or right"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-8-left-only.jpg.svg/8ade656f-9a6e-4fb4-ac74-4f5079a9a453",
+        "context": "",
+        "correct": "Turn left only",
+        "meaning": "",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "Turn right only",
+            "Go straight only",
+            "This lane can go in any direction",
+            "This lane can go either straight or left",
+            "This lane can go either straight or right"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-8-no-turns.jpg.svg/1de7defe-0b69-44c1-8ad2-ea6a67cef4a9",
+        "context": "",
+        "correct": "Go straight",
+        "meaning": "",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "Look up!",
+            "Turn right only",
+            "This lane can go in any direction",
+            "This lane can go either straight or left",
+            "This lane can go either straight or right"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-8-right-only.jpg.svg/667d794b-167a-4a8d-b312-de9d891833f1",
+        "context": "",
+        "correct": "Turn right only",
+        "meaning": "",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "Turn left only",
+            "Go straight only",
+            "This lane can go in any direction",
+            "This lane can go either straight or left",
+            "This lane can go either straight or right"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-8-no-right-turn-red.jpg.svg/a527cfd6-e97b-4a83-8236-53e2ddbbce52",
+        "context": "",
+        "correct": "No right turn on red",
+        "meaning": "Wait for green light before making a right turn",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "No right turn on yellow",
+            "No right turn on green",
+            "No left turn on red",
+            "No left turn on yellow",
+            "No left turn on green"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-8-centre-lane.jpg.svg/097b805f-53c7-4cb4-b9b2-4c63bb10af87",
+        "context": "",
+        "correct": "Centre turning lane",
+        "meaning": "",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "Outer turning lane",
+            "Left turns allowed",
+            "Right turns allowed"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-8-yield-bikes.jpg.svg/44c4fc28-cc47-4e66-8965-ea047a02aa01",
+        "context": "",
+        "correct": "Turning vehicle yields to bikes",
+        "meaning": "",
+        "type": "Regulatory",
+        "possible_incorrect": [
+            "Hit the biker",
+            "Go straight or turn right",
+            "Right turns prohibited"
+        ]
+    },
+
+
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-9-2way.jpg.svg/0e7b712e-f1a6-48de-a41f-48730986a4c4",
+        "context": "",
+        "correct": "Two-way traffic ahead",
+        "meaning": "You're approaching an area where there is 2 way trafic (traffic heading in opposite directions)",
+        "type": "Warning",
+        "possible_incorrect": [
+            "One-way traffic ahead",
+            "Divided highway ahead",
+            "No turns ahead"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-9-1.jpg.svg/02966be1-3afe-47ac-a297-8c52b41418da",
+        "context": "",
+        "correct": "Divided highway ahead",
+        "meaning": "The highway divides soon",
+        "type": "Warning",
+        "possible_incorrect": [
+            "Walls are not real and can be driven through",
+            "Both left and right turns are allowed",
+            "Railway crossing"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-9-slippery.jpg.svg/c2842579-944b-4c88-bc94-c1b394224f91",
+        "context": "",
+        "correct": "Road surface slippery when wet",
+        "meaning": "When the roads are wet they can be slippery",
+        "type": "Warning",
+        "possible_incorrect": [
+            "Car's start jumping",
+            "Road is always slippery",
+            "Surface subject to icing"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-9-bump.jpg.svg/849aa97c-bd67-42cb-a89a-2e79a7782fa8",
+        "context": "",
+        "correct": "Bumpy or rough road ahead",
+        "meaning": "You're approaching an area where the road is bumpy and/or rough",
+        "type": "Warning",
+        "possible_incorrect": [
+            "Road gets spiky",
+            "Grooved pavement ahead",
+            "Pavement drop-off"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-9-obstruction.jpg.svg/2fc45a6c-d1ec-442f-89d1-152d8b23a580",
+        "context": "",
+        "correct": "Obstruction",
+        "meaning": "You must pass to either side",
+        "type": "Warning",
+        "possible_incorrect": [
+            "Divided highway ahead",
+            "Divided highway begins",
+            "Divided highway ends"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-9-2.jpg.svg/51371997-361c-45e5-b409-02ea2af7a03b",
+        "context": "",
+        "correct": "Divided highway begins",
+        "meaning": "Keep to the right",
+        "type": "Warning",
+        "possible_incorrect": [
+            "Divided highway ends",
+            "Road narrows",
+            "Road widens",
+            "Narrow bridge ahead",
+            "Wide bridge ahead"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-9-deer.jpg.svg/e5562a54-73a1-43cd-8a1e-dda8a6db2e2d",
+        "context": "",
+        "correct": "Section of roadway regularly crossed by deer",
+        "meaning": "",
+        "type": "Warning",
+        "possible_incorrect": [
+            "Deer jumping",
+            "Section of roadway regularly crossed by cattle",
+            "Moose crossing ahead"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-9-hill.jpg.svg/aa3696cf-d0cf-4edc-a12c-acc7551a9529",
+        "context": "",
+        "correct": "Steep hill ahead",
+        "meaning": "Shift to lower gear or slow down if going down very steep hill",
+        "type": "Warning",
+        "possible_incorrect": [
+            "A gentle incline ahead",
+            "Trucks roll fast down this hill",
+            "Steep decline ahead"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-9-stop.jpg.svg/70feeea3-808c-4617-8a5c-35d6d560b16f",
+        "context": "",
+        "correct": "Stop sign ahead",
+        "meaning": "",
+        "type": "Warning",
+        "possible_incorrect": [
+            "There is a stop sign above you",
+            "Traffic control person ahead",
+            "Yield sign ahead"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-9-3.jpg.svg/e5b8f4d1-bba6-484f-98f1-99e38a70a01f",
+        "context": "",
+        "correct": "Divided highway ends",
+        "meaning": "",
+        "type": "Warning",
+        "possible_incorrect": [
+            "Divided highway begins",
+            "Road narrows",
+            "Road widens",
+            "Narrow bridge ahead",
+            "Wide bridge ahead"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-9-signals.jpg.svg/8ff419e3-c926-4d19-8042-fc0f5ffe8b68",
+        "context": "",
+        "correct": "Traffic signals ahead",
+        "meaning": "",
+        "type": "Warning",
+        "possible_incorrect": [
+            "Traffic signals broken",
+            "Traffic control person ahead",
+            "Turns allowed on any color of the traffic light"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-9-rail.jpg.svg/4c95e727-ee76-4871-bd0d-50c62a6ac76d",
+        "context": "",
+        "correct": "Railway ahead",
+        "meaning": "",
+        "type": "Warning",
+        "possible_incorrect": [
+            "Concealed or hidden intersection ahead",
+            "Traffic signals ahead",
+            "Turn onto the railway ahead"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-9-narrows.jpg.svg/8a57e4ab-2cbd-4b14-8e76-a95550a37e34",
+        "context": "",
+        "correct": "Road narrows",
+        "meaning": "",
+        "type": "Warning",
+        "possible_incorrect": [
+            "Narrow bridge ahead",
+            "Narrow alley ahead",
+            "Road widens"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-9-bridge.jpg.svg/a6163bef-1966-4365-a7d4-d0ffdacb0b6f",
+        "context": "",
+        "correct": "Narrow bridge ahead",
+        "meaning": "",
+        "type": "Warning",
+        "possible_incorrect": [
+            "Road narrows",
+            "Narrow alley ahead",
+            "Road widens"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-9-left-lane-ends.jpg.svg/68fe0235-83b3-4a9f-85a1-8e05bf247171",
+        "context": "",
+        "correct": "Lane ends",
+        "meaning": "Right lane ends",
+        "type": "Warning",
+        "possible_incorrect": [
+            "Merge",
+            "Lane starts",
+            "Road ends",
+            "Pavement begins",
+            "Pavement ends"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-9-winding.jpg.svg/ed80cbe6-0e7b-489d-9575-18551d48c1b5",
+        "context": "",
+        "correct": "Winding road ahead",
+        "meaning": "First curve right",
+        "type": "Warning",
+        "possible_incorrect": [
+            "Reverse curve ahead",
+            "Bendy road ahead",
+            "Straight road ahead"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-9-reversecurve.jpg.svg/6c56e0c8-684c-45d9-85e5-1f3fa94dac16",
+        "context": "",
+        "correct": "Reverse curve ahead",
+        "meaning": "",
+        "type": "Warning",
+        "possible_incorrect": [
+            "Sharp curve to the right ahead",
+            "Winding roads",
+            "Left turn ahead",
+            "Straight curve ahead"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-9-curve.jpg.svg/af3bb5b5-5fda-4c5a-871d-ac5162774e62",
+        "context": "",
+        "correct": "Curve to the right ahead",
+        "meaning": "",
+        "type": "Warning",
+        "possible_incorrect": [
+            "Sharp curve to the right ahead",
+            "Reverse curve ahead",
+            "No right turn allowed"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-9-sharpcurve.jpg.svg/67479483-83cc-4f2c-a3c2-3366297b76d6",
+        "context": "",
+        "correct": "Sharp curve to the right ahead",
+        "meaning": "",
+        "type": "Warning",
+        "possible_incorrect": [
+            "No right turn allowed",
+            "Soft curve to the right ahead",
+            "Super awesome reverse right curve ahead"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-9-3point8.jpg.svg/19b51cbe-cfd4-47be-8fe2-edb96216bad2",
+        "context": "",
+        "correct": "Underpass ahead",
+        "meaning": "",
+        "type": "Warning",
+        "possible_incorrect": [
+            "Vehicles must be above 3.8m tall",
+            "Overpass ahead",
+            "Height limit ahead"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-9-hiddenintersection.jpg.svg/8aac3747-f6dc-482b-ada4-3c02d84a0ab8",
+        "context": "",
+        "correct": "Concealed or hidden intersection ahead",
+        "meaning": "",
+        "type": "Warning",
+        "possible_incorrect": [
+            "Railway crossing",
+            "One-way traffic ahead",
+            "Road merges ahead"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-9-added-lane.jpg.svg/49be06cc-1f6a-4dad-88b5-3cf8d4761259",
+        "context": "",
+        "correct": "Added lane",
+        "meaning": "",
+        "type": "Warning",
+        "possible_incorrect": [
+            "Two lanes merge ahead",
+            "Lane ends",
+            "Removed lane",
+            "Pavement ends"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-9-2lanes.jpg.svg/a68b48c5-c9ad-4a94-9cdb-8ce61e66887a",
+        "context": "",
+        "correct": "Two lanes merge ahead",
+        "meaning": "",
+        "type": "Warning",
+        "possible_incorrect": [
+            "Lane ends",
+            "Concealed or hidden intersection ahead",
+            "Road ends",
+            "Two-way traffic ahead"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-9-checkerboard.jpg.svg/cdf6d139-5769-43be-ad69-5524d0e97b99",
+        "context": "",
+        "correct": "Checkerboard",
+        "meaning": "Road ends ahead",
+        "type": "Warning",
+        "possible_incorrect": [
+            "Pavement ends",
+            "Grid road ends",
+            "Chess tournament ahead"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-9-pavement.jpg.svg/a479a5da-a263-48f8-8a18-18e63ecb6568",
+        "context": "",
+        "correct": "Pavement ends",
+        "meaning": "Continuation has gravel surface",
+        "type": "Warning",
+        "possible_incorrect": [
+            "Pavement begins",
+            "Road ends",
+            "Lane ends"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-9-icing.jpg.svg/670334cb-d178-485d-8780-546cabdece88",
+        "context": "",
+        "correct": "Surface subject to icing",
+        "meaning": "Bridge or roadway surface may be slippery at zero degrees Celsius°, slow down",
+        "type": "Warning",
+        "possible_incorrect": [
+            "Road surface slippery when wet",
+            "Cars begin to grow legs during freezing temperatures",
+            "Cars freeze closed at low temperatures"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-9-snowmobile.jpg.svg/cd453655-790c-4b82-bc10-f636ae5db84d",
+        "context": "",
+        "correct": "Snowmobile crossing ahead",
+        "meaning": "",
+        "type": "Warning",
+        "possible_incorrect": [
+            "Snowmobile parking ahead",
+            "Bicycle lane",
+            "Railway crossing",
+            "Snowmobile museum ahead"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-9-cattle.jpg.svg/4e169ced-47e6-4a1b-9d1f-b259b3e757c9",
+        "context": "",
+        "correct": "Cattle crossing ahead",
+        "meaning": "Why in the world does this one even exist?",
+        "type": "Warning",
+        "possible_incorrect": [
+            "Deer crossing ahead",
+            "Moose crossing ahead",
+            "Dairy farm ahead",
+            "Zoo ahead",
+            "Section of roadway regularly crossed by animals"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-9-t-intersection.jpg.svg/50041052-b4d7-47be-8fa8-db65e46c6b84",
+        "context": "",
+        "correct": "T-intersection",
+        "meaning": "Warns of T-intersection",
+        "type": "Warning",
+        "possible_incorrect": [
+            "Merge lane",
+            "Railway crossing",
+            "Two-way traffic ahead"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-9-playground.jpg.svg/735cdccc-b0d4-4511-a9f7-a6952cc69d92",
+        "context": "",
+        "correct": "Playground ahead",
+        "meaning": "When this sign has a km/h tab mounted underneath, it means that this speed is to be observed",
+        "type": "Warning",
+        "possible_incorrect": [
+            "School zone ahead",
+            "Basketball court nearby",
+            "School crosswalk ahead",
+            "Pedestrian crosswalk or corridor ahead"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-9-crosswalk.jpg.svg/40b3c7bf-4263-4027-9054-17f67cc7782f",
+        "context": "",
+        "correct": "Pedestrian crosswalk or corridor ahead",
+        "meaning": "",
+        "type": "Warning",
+        "possible_incorrect": [
+            "Bus stop ahead",
+            "Playground ahead",
+            "School zone ahead",
+            "School crosswalk ahea"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-9-bus-stop-ahead.jpg.svg/006375d5-d20f-4a43-b742-1df9bea88d16",
+        "context": "",
+        "correct": "School bus stop ahead",
+        "meaning": "",
+        "type": "Warning",
+        "possible_incorrect": [
+            "Bus stop ahead",
+            "Free parking for uber drivers",
+            "School zone ahead"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-9-schollcrosswalkahead.jpg.svg/39f22e57-80a7-47dd-8385-4f174c83680e",
+        "context": "",
+        "correct": "School crosswalk ahead",
+        "meaning": "",
+        "type": "Warning",
+        "possible_incorrect": [
+            "Pedestrian crosswalk or corridor ahead",
+            "School zone ahead",
+            "School bus stop ahead"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-9-chevron.jpg.svg/a828c49a-d556-4a8e-95e2-2690ddd600b0",
+        "context": "",
+        "correct": "Chevron (arrowhead)",
+        "meaning": "Posted in groups to guide drivers around sharp curves in the road",
+        "type": "Warning",
+        "possible_incorrect": [
+            "Dont go this way",
+            "Hazard close to the edge of the road",
+            "Hazard in middle of road"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-9-slow-moving.jpg.svg/e7923b7e-940a-43cf-9816-46fbd290fa62",
+        "context": "",
+        "correct": "Slow moving vehicle",
+        "meaning": "Mounted on the rear of vehicles that travel at speeds less than 40 km/h. It warns drivers approaching from behind to slow down. Highway work zones may also be equipped with photo speed enforcement.",
+        "type": "Warning",
+        "possible_incorrect": [
+            "Fast moving vehicle",
+            "Yield",
+            "Construction ahead"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-9-hazard.jpg.svg/c93995c6-2243-4e03-9920-94355fe70b1b",
+        "context": "",
+        "correct": "Hazard close to the edge of the road",
+        "meaning": "The downward lines show the side on which you may safely pass",
+        "type": "Warning",
+        "possible_incorrect": [
+            "Hazard in middle of road",
+            "Chevron",
+            "Arrowhead"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-9-overdimension.jpg.svg/c265603c-7700-478d-9b26-df899ea51058",
+        "context": "",
+        "correct": "Warning sign on overdimension loads or on escort vehicles",
+        "meaning": "",
+        "type": "Warning",
+        "possible_incorrect": [
+            "Dangerous Driver",
+            "Dam ahead",
+            "Dragonfruit transportation",
+            "Do not pass",
+            "Watch out for rolling door between the hours of 09:00 and 21:00"
+        ]
+    },
+
+
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-10-prepared-to-stop.jpg.svg/5e67f604-f22c-4ed5-8fd3-c538347d20cb",
+        "context": "",
+        "correct": "Traffic control person ahead",
+        "meaning": "Be prepared to stop for instructions",
+        "type": "Construction",
+        "possible_incorrect": [
+            "Stop sign ahead",
+            "Construction ahead",
+            "Pedestrian's holding stop signs ahead"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-10-survey.jpg.svg/b6651cb0-b8f2-44ff-9a68-d7b5f0f5dcab",
+        "context": "",
+        "correct": "Survey crew ahead",
+        "meaning": "",
+        "type": "Construction",
+        "possible_incorrect": [
+            "Person taking pictures",
+            "Wedding photographer",
+            "Bird watcher",
+            "Stick watching enthusiast"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-10-worker.jpg.svg/e5d8cec3-ab94-4835-8aa9-2744d0f0634e",
+        "context": "",
+        "correct": "Highway workers",
+        "meaning": "",
+        "type": "Construction",
+        "possible_incorrect": [
+            "Worker's not present",
+            "Highway workers giving presents to each other for Christmas",
+            "Coal mines nearby"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-10-enterance.jpg.svg/f0ac3ae8-dd8b-4083-ab6e-e3120ed84ce2",
+        "context": "",
+        "correct": "Truck entrance left/right",
+        "meaning": "The location at which trucks are entering, leaving or crossing",
+        "type": "Construction",
+        "possible_incorrect": [
+            "No trucks allowed",
+            "Heavy trucks should use this roadway",
+            "Highway workers"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-10-overhead-lines.jpg.svg/5cab55a4-6b91-46f9-9124-fd5fedb1d831",
+        "context": "",
+        "correct": "Overhead lines",
+        "meaning": "Be prepared to stop if you are driving a vehicle with a high load",
+        "type": "Construction",
+        "possible_incorrect": [
+            "Lines overhead",
+            "Head over lines",
+            "Over line heads"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-10-construction.jpg.svg/caf956df-27eb-4d78-8729-6ae2c5e9d754",
+        "context": "",
+        "correct": "Construction ahead",
+        "meaning": "This sign indicates you are entering a construction zone. Drive with extra caution and be prepared for changes in the speed limit",
+        "type": "Construction",
+        "possible_incorrect": [
+            "Construction above you",
+            "Construction behind you",
+            "Construction to your side"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-10-prepare-to-stop.jpg.svg/45b8efcc-8692-43ef-a7ce-aa285088996e",
+        "context": "",
+        "correct": "Be prepared to stop",
+        "meaning": "I'm sorry dyslexic people...",
+        "type": "Construction",
+        "possible_incorrect": [
+            "How am I even supposed to make a wrong answer for this one if it says it on the sign :(",
+            "Prepared to be stop",
+            "Stop prepared to be",
+            "To stop prepared be",
+            "Be to prepared stop",
+            "Prepared be stop to",
+            "Preapared stop be to"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-10-pavement.jpg.svg/ba34ee99-49e9-42bc-91b3-bcd78e4143e0",
+        "context": "",
+        "correct": "Pavement drop-off",
+        "meaning": "This sign warns motorists that they are on or approaching a section of roadway where either the adjacent lane or shoulder or both are lower or higher than the motorist's travel lane",
+        "type": "Construction",
+        "possible_incorrect": [
+            "Drunk drivers ahead",
+            "Scary edge of cliff",
+            "No tipping over allowed"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/groovedpavement-150x150.jpg/9ce78042-0137-94c7-c149-1caa5db9dc8f?t=1753910502977",
+        "context": "",
+        "correct": "Grooved pavement ahead",
+        "meaning": "",
+        "type": "Construction",
+        "possible_incorrect": [
+            "Bumpy road ahead",
+            "Road gets spiky",
+            "Divided highway ahead"
+        ]
+    },
+
+    
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-13-canada.jpg.svg/b2b55260-ef23-4721-81f2-cc1da6d9620d",
+        "context": "",
+        "correct": "Trans Canada Highway",
+        "meaning": "",
+        "type": "Guide",
+        "possible_incorrect": [
+            "Provincial Highway",
+            "Numbered Rural",
+            "Municipal Route Marker",
+            "Airport"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-13-prov.jpg.svg/a188bed1-ef2d-4a3a-870b-24e155eee146",
+        "context": "",
+        "correct": "Provincial Highway",
+        "meaning": "",
+        "type": "Guide",
+        "possible_incorrect": [
+            "Trans Canada Highway",
+            "Numbered Rural",
+            "Municipal Route Marker",
+            "Airport"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/municipalruralmarker-111x150.jpg/b82955a8-f926-9bb1-6165-9cbba0bf92f6?t=1753910650787",
+        "context": "",
+        "correct": "Numbered Rural",
+        "meaning": "Municipal Route Marker",
+        "type": "Guide",
+        "possible_incorrect": [
+            "Trans Canada Highway",
+            "Provincial Highway",
+            "Airport"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-13-airport.jpg.svg/aacd4251-1263-425e-afdc-5c282b4d0e59",
+        "context": "",
+        "correct": "Airport",
+        "meaning": "The plane points direction to airport",
+        "type": "Guide",
+        "possible_incorrect": [
+            "Trans Canada Highway",
+            "Provincial Highway",
+            "Numbered Rural",
+            "Municipal Route Marker"
+        ]
+    },
+
+    
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-14-town.jpg.svg/560cf8a6-5522-43aa-8158-719f9b383961",
+        "context": "",
+        "correct": "Advance community sign with service tabs",
+        "meaning": "",
+        "type": "Information",
+        "possible_incorrect": [
+            "Telephone",
+            "Picnic facilities",
+            "Accommodation",
+            "Trailer facilities",
+            "Food",
+            "Swimming",
+            "Camping",
+            "Hospital",
+            "Golf course",
+            "Police",
+            "Museum",
+            "Gasoline fuel\nDiesel fuel (D)",
+            "Information"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-13-phone.jpg.svg/6d5bd669-06d0-4e9e-b21f-91f4890c5b5a",
+        "context": "",
+        "correct": "Telephone",
+        "meaning": "",
+        "type": "Information",
+        "possible_incorrect": [
+            "Picnic facilities",
+            "Accommodation",
+            "Trailer facilities",
+            "Food",
+            "Swimming",
+            "Camping",
+            "Hospital",
+            "Golf course",
+            "Police",
+            "Museum",
+            "Gasoline fuel\nDiesel fuel (D)",
+            "Information"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-14-picnic.jpg.svg/bd37af3c-929b-4990-b57c-3d5763e8d535",
+        "context": "",
+        "correct": "Picnic facilities",
+        "meaning": "",
+        "type": "Information",
+        "possible_incorrect": [
+            "Telephone",
+            "Accommodation",
+            "Trailer facilities",
+            "Food",
+            "Swimming",
+            "Camping",
+            "Hospital",
+            "Golf course",
+            "Police",
+            "Museum",
+            "Gasoline fuel\nDiesel fuel (D)",
+            "Information"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-14-accom.jpg.svg/96ad6a0b-15ac-4539-a5b2-933f6d9d93bc",
+        "context": "",
+        "correct": "Accommodation",
+        "meaning": "",
+        "type": "Information",
+        "possible_incorrect": [
+            "Telephone",
+            "Picnic facilities",
+            "Trailer facilities",
+            "Food",
+            "Swimming",
+            "Camping",
+            "Hospital",
+            "Golf course",
+            "Police",
+            "Museum",
+            "Gasoline fuel\nDiesel fuel (D)",
+            "Information"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-14-trailer.jpg.svg/0314541a-0b44-43ff-a9b0-b2d9089060d8",
+        "context": "",
+        "correct": "Trailer facilities",
+        "meaning": "",
+        "type": "Information",
+        "possible_incorrect": [
+            "Telephone",
+            "Picnic facilities",
+            "Accommodation",
+            "Food",
+            "Swimming",
+            "Camping",
+            "Hospital",
+            "Golf course",
+            "Police",
+            "Museum",
+            "Gasoline fuel\nDiesel fuel (D)",
+            "Information"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-14-food.jpg.svg/fef8f163-2729-4f31-8ffc-06d05f86bd20",
+        "context": "",
+        "correct": "Food",
+        "meaning": "",
+        "type": "Information",
+        "possible_incorrect": [
+            "Telephone",
+            "Picnic facilities",
+            "Accommodation",
+            "Trailer facilities",
+            "Swimming",
+            "Camping",
+            "Hospital",
+            "Golf course",
+            "Police",
+            "Museum",
+            "Gasoline fuel\nDiesel fuel (D)",
+            "Information"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-13-swimming.jpg.svg/d15fc919-f5c5-4b49-bc90-4ceebf2cc6ce",
+        "context": "",
+        "correct": "Swimming",
+        "meaning": "",
+        "type": "Information",
+        "possible_incorrect": [
+            "Telephone",
+            "Picnic facilities",
+            "Accommodation",
+            "Trailer facilities",
+            "Food",
+            "Camping",
+            "Hospital",
+            "Golf course",
+            "Police",
+            "Museum",
+            "Gasoline fuel\nDiesel fuel (D)",
+            "Information"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-13-camping.jpg.svg/97f0718e-5500-4cfb-adde-61410ccbea0f",
+        "context": "",
+        "correct": "Camping",
+        "meaning": "",
+        "type": "Information",
+        "possible_incorrect": [
+            "Telephone",
+            "Picnic facilities",
+            "Accommodation",
+            "Trailer facilities",
+            "Food",
+            "Swimming",
+            "Hospital",
+            "Golf course",
+            "Police",
+            "Museum",
+            "Gasoline fuel\nDiesel fuel (D)",
+            "Information"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-14-hospital.jpg.svg/5c0024b5-4db6-4937-a15c-c3364865c33f",
+        "context": "",
+        "correct": "Hospital",
+        "meaning": "",
+        "type": "Information",
+        "possible_incorrect": [
+            "Telephone",
+            "Picnic facilities",
+            "Accommodation",
+            "Trailer facilities",
+            "Food",
+            "Swimming",
+            "Camping",
+            "Golf course",
+            "Police",
+            "Museum",
+            "Gasoline fuel\nDiesel fuel (D)",
+            "Information"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-13-golf.jpg.svg/a9ee5b15-2506-43a8-9c3c-8d6e89e18b35",
+        "context": "",
+        "correct": "Golf course",
+        "meaning": "",
+        "type": "Information",
+        "possible_incorrect": [
+            "Telephone",
+            "Picnic facilities",
+            "Accommodation",
+            "Trailer facilities",
+            "Food",
+            "Swimming",
+            "Camping",
+            "Hospital",
+            "Police",
+            "Museum",
+            "Gasoline fuel\nDiesel fuel (D)",
+            "Information"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-14-police.jpg.svg/5f78f34b-50e6-462d-b66a-36326c83a172",
+        "context": "",
+        "correct": "Police",
+        "meaning": "",
+        "type": "Information",
+        "possible_incorrect": [
+            "Telephone",
+            "Picnic facilities",
+            "Accommodation",
+            "Trailer facilities",
+            "Food",
+            "Swimming",
+            "Camping",
+            "Hospital",
+            "Golf course",
+            "Museum",
+            "Gasoline fuel\nDiesel fuel (D)",
+            "Information"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-13-mus.jpg.svg/110fe035-adf5-4070-a24d-2498be6928fd",
+        "context": "",
+        "correct": "Museum",
+        "meaning": "",
+        "type": "Information",
+        "possible_incorrect": [
+            "Telephone",
+            "Picnic facilities",
+            "Accommodation",
+            "Trailer facilities",
+            "Food",
+            "Swimming",
+            "Camping",
+            "Hospital",
+            "Golf course",
+            "Police",
+            "Gasoline fuel\nDiesel fuel (D)",
+            "Information"
+        ]
+    },
+    {
+        "image": "https://sgi.sk.ca/documents/37148/138145/4-14-gas.jpg.svg/6e5a4b12-9d1a-4421-8097-aa644ea4ae9a",
+        "context": "",
+        "correct": "Gasoline fuel\nDiesel fuel (D)",
+        "meaning": "",
+        "type": "Information",
+        "possible_incorrect": [
+            "Telephone",
+            "Picnic facilities",
+            "Accommodation",
+            "Trailer facilities",
+            "Food",
+            "Swimming",
+            "Camping",
+            "Hospital",
+            "Golf course",
+            "Police",
+            "Museum",
+            "Information"
+        ]
+    }
+]

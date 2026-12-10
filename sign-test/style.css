@@ -1,0 +1,123 @@
+html {
+    background-color: blanchedalmond;
+    height: 100%;
+    text-align: center;
+}
+
+body {
+    margin: 0;
+    height: 100%;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding: 35px 0;
+    box-sizing: border-box;
+}
+
+body > div {
+    background-color: white;
+    width: 92%;
+    height: 90%;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+footer, header {
+    background-color: white;
+    width: 100%;
+    height: 30px;
+    left: 0;
+    position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 0 5px;
+    box-sizing: border-box;
+    z-index: 1000;
+}
+
+header {
+    top: 0;
+    border-bottom: 2px solid black;
+}
+footer {
+    bottom: 0;
+    border-top: 2px solid black;
+}
+
+h1 {
+    font-size: 70px;
+}
+
+p {
+    font-size: large;
+}
+
+
+#question {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+#context, #imagedisclaimer {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.image-container img {
+    max-width: 512px;
+    min-width: 256px;
+    height: auto;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+}
+
+#options-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 50%;
+    max-width: 700px;
+}
+
+.option, #next {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f9f9f9;
+    width: 100%;
+    height: 40px;
+    border: 2px solid black;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.2s;
+}
+
+.option:hover {
+    background-color: #e0e0e0;
+}
+
+.option input {
+    margin-right: 10px;
+}
+
+#next {
+    max-width: 1100px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+#meaning {
+    height: 205px;
+    width: 50%;
+    max-width: 700px;
+}
