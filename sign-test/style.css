@@ -116,8 +116,12 @@ p {
     border-radius: 10px;
 }
 
-#meaning {
-    height: 205px;
+#info {
     width: 50%;
     max-width: 700px;
+    height: 205px;
 }
+
+#meaning { height: 50%; }
+#type { height: 10%; }
+#rev { height: 10%; }

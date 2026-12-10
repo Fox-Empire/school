@@ -1,11 +1,15 @@
 const questionDiv = document.getElementById("question");
 const start = document.getElementById("pre");
 const context = document.getElementById("context");
-const meaning = document.getElementById("meaning");
 const image = document.getElementById("image");
 const results = document.getElementById("results");
 const resultsText = document.getElementById("result-text-1");
 const stupid_result = document.getElementById("youre_stupid");
+
+const info = document.getElementById("info");
+const meaning = document.getElementById("meaning");
+const rev = document.getElementById("rev");
+const typ = document.getElementById("type");
 
 const optionsForm = document.getElementById("options-form");
 
@@ -125,8 +129,11 @@ async function startTest() {
                     radio.closest('.option').style.backgroundColor = "#91eb2a";
                 }
             });
+            
             meaning.textContent = currentQuestion.meaning;
-            meaning.removeAttribute("style");
+            rev.textContent = currentQuestion?.rev ? `This is the ${currentQuestion.rev} version of this sign` : "";
+            typ.textContent = currentQuestion?.type ? `This is a ${currentQuestion.type} sign` : "";
+            info.style.display = ''
 
         } else {
             console.log("No option selected (timed out or skipped).");
@@ -141,8 +148,9 @@ async function startTest() {
         document.querySelectorAll('input[name="sign-option"]').forEach(radio => {
             radio.closest('.option').style.backgroundColor = "";
         });
-        meaning.textContent = "";
-        meaning.style.display = 'none';
+
+        info.style.display = 'none'
+
         document.querySelectorAll('input[name="sign-option"]').forEach(radio => {
             radio.checked = false;
         });
